@@ -57,6 +57,8 @@ model on its own records before using its scores.
 - **Project repository:** [Team 04 hotel cancellation project](https://github.com/liuhaixiang-um/cisc7204-Class_D-Team_04)
 - **Status:** Completed as a retrospective study
 
+**Reproduce the results:** Open the [executed notebook](https://github.com/liuhaixiang-um/cisc7204-Class_D-Team_04/blob/main/notebooks/01_project_rerun.ipynb) to review the saved figures and metrics. Follow the [setup and test-run guide](https://github.com/liuhaixiang-um/cisc7204-Class_D-Team_04#5-setup) to install the pinned environment. From the repository root, run `python run_notebook.py` to replay the frozen results and `python verify_provenance.py` to check the data and result hashes.
+
 ### Iris Morphology: How Well Do Petal Measurements Separate Species?
 
 **Research question:** How well do petal length and petal width separate
